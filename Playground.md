@@ -1,4 +1,4 @@
-# Playgroundの作成
+### Get started on the Playground
 
 ・Xcode6を起動する
 
