@@ -2,6 +2,8 @@
 
 ・Xcode6起動
 
+![test](wiki/images/myfirstapp/1.start_xcode6.png)
+
 ![start xcode6](https://github.com/jollyjoester/SwiftTrial/wiki/images/myfirstapp/1.start_xcode6.png)
 
 ・「Create a new Xcode project」クリック
